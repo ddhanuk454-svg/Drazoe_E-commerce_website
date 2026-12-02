@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRAZOE - Create Account</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body id="top">
+
+    <main class="signup-page">
+
+        <section class="signup-card">
+            <a href="login.html" id="i">← Back</a>
+            <!-- Heading -->
+            <h1 class="signup-title">
+                Create Your <span>Account</span>
+            </h1>
+
+            <p class="signup-subtitle">
+                Start your journey with DRAZOE
+            </p>
+
+            <!-- Signup Form -->
+            <form class="signup-form" novalidate>
+                <!-- Full Name -->
+                <div class="auth-validation-field">
+                    <div class="form-group">
+                        <span class="input-icon"><i class="fa-solid fa-circle-user"></i></span>
+                        <input type="text" name="name" class="form-input" placeholder="Full Name" required>
+                    </div>
+                    <small class="auth-field-error" data-signup-error="name">Please Enter Your Name</small>
+                </div>
+
+                <!-- Email -->
+                <div class="auth-validation-field">
+                    <div class="form-group">
+                        <span class="input-icon"><i class="fa-solid fa-envelope"></i></span>
+                        <input type="email" name="email" class="form-input" placeholder="Email Address" required>
+                    </div>
+                    <small class="auth-field-error" data-signup-error="email">Please Enter Your Email</small>
+                </div>
+
+                <!-- Phone -->
+                <div class="auth-validation-field">
+                    <div class="form-group">
+                        <span class="input-icon"><i class="fa-solid fa-phone"></i></span>
+                        <input type="tel" name="phone" class="form-input" placeholder="Phone Number" required>
+                    </div>
+                    <small class="auth-field-error" data-signup-error="phone">Please Enter Your Phone</small>
+                </div>
+
+                <!-- Password -->
+                <div class="auth-validation-field">
+                    <div class="form-group">
+                        <span class="input-icon"><i class="fa-solid fa-lock"></i></span>
+                        <input type="password" name="password" class="form-input" placeholder="Password" required>
+                        <span class="password-icon"><i class="fa-solid fa-eye"></i></span>
+                    </div>
+                    <small class="auth-field-error" data-signup-error="password">Please Enter Your Password</small>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="auth-validation-field">
+                    <div class="form-group">
+                        <span class="input-icon"><i class="fa-solid fa-lock"></i></span>
+                        <input type="password" name="confirm-password" class="form-input" placeholder="Confirm Password" required>
+                        <span class="password-icon"><i class="fa-solid fa-eye"></i></span>
+                    </div>
+                    <small class="auth-field-error" data-signup-error="confirm-password">Please Confirm Your Password</small>
+                </div>
+
+                <!-- Terms -->
+                <div class="auth-validation-field terms-validation-field">
+                    <div class="terms-group">
+                        <input type="checkbox" name="terms" class="terms-checkbox" required>
+                        <p class="terms-text">
+                            I agree to the
+                            <a href="#">Terms & Conditions</a>
+                            and
+                            <a href="#">Privacy Policy</a>
+                        </p>
+                    </div>
+                    <small class="auth-field-error" data-signup-error="terms">Please Accept the Terms &amp; Conditions</small>
+                </div>
+
+                <!-- Signup Button -->
+                <button type="submit" class="signup-button">
+                    Sign Up →
+                </button>
+
+                <!-- OR -->
+                <div class="divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-text">OR</span>
+                    <span class="divider-line"></span>
+                </div>
+
+                <!-- Social Login -->
+                <div class="social-login">
+
+                    <button type="button" class="social-button">
+                        <span class="google-icon"><i class="fa-brands fa-google"></i></span>
+                        Continue with Google
+                    </button>
+
+                    <button type="button" class="social-button">
+                        <span class="facebook-icon"><i class="fa-brands fa-facebook"></i></span>
+                        Continue with Facebook
+                    </button>
+
+                </div>
+
+                <!-- Login -->
+                <p class="login-text">
+                    Already have an account?
+                    <a href="login.html" class="login-link">Login</a>
+               </p>
+
+            </form>
+        </section>
+    </main>
+<script src="cart.js" defer></script>
+<script src="site-interactions.js" defer></script>
+<script src="mobile-nav.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Drazoe e-eccormce website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body id="top">
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span>𝓓</span>𝓡𝓐𝓩𝓞𝓔
+        <small>Shop Beyond Limits</small>
+    </a>
+
+    <nav class="menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="shope.html">Shop</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+
+    <div class="right-section">
+
+        
+        <div class="search-box">
+
+            <input type="text" placeholder="Search products...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+
+
+   <!-- login singup -->
+        
+       <a href="login.html" class="icon">
+        <i class="fa-solid fa-user"></i>
+        login/SingUp
+       </a>
+       <a href="cart.html" class="icon">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+        <p id="cart-span">0</p>
+       </a>
+    </div>
+</header>
+<nav class="mobile-category-strip" aria-label="Shop by category">
+    <a href="electronic.html"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i><span>Electronics</span></a>
+    <a href="fashion.html"><i class="fa-solid fa-shirt" aria-hidden="true"></i><span>Fashion</span></a>
+    <a href="footwear.html"><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i><span>Footwear</span></a>
+    <a href="health.html"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i><span>Health</span></a>
+    <a href="makeup.html"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i><span>Beauty</span></a>
+   <a href="books.html"><i class="fa-solid fa-book" aria-hidden="true"></i><span>Books</span></a>
+   <a href="toys.html"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Toys</span></a>
+</nav>
+    <!-- hero section -->
+    <section class="hero" aria-label="Featured products">
+        <div class="hero-element">
+        <p class="hero-eyebrow"><i class="fa-solid fa-sparkles" aria-hidden="true"></i> Find your next favorite</p>
+        <h1 class="hero-title">STYLE QUALITY<br><span>PERFORMANCE</span></h1>
+        <p class="hero-description">Discover great products at unbeatable prices.<br>Only on <b>Drazoe.</b></p>
+   
+        <div class="element1">
+        <a href="shope.html"><button id="btn">Shope Now <i class="fa-solid fa-arrow-right"></i></button></a>
+        <a href="deals.html"><button id="btnn">Explore Deals</button></a>
+        </div>
+        </div>
+    </section>
+
+    <!-- regional markets -->
+    <section class="market-story" aria-labelledby="market-story-title">
+        <div class="market-story__map" aria-label="South Asia market map">
+            <svg viewBox="0 0 520 420" role="img" aria-label="Stylized dotted map of South Asia">
+                <defs>
+                    <pattern id="marketDots" width="9" height="9" patternUnits="userSpaceOnUse">
+                        <circle cx="2.5" cy="2.5" r="1.35" fill="#4b1e3f"/>
+                    </pattern>
+                    <clipPath id="indiaShape">
+                        <path d="M171 54 L218 39 L253 52 L284 43 L319 72 L335 112 L373 132 L395 163 L382 188 L342 194 L328 219 L348 244 L331 270 L303 286 L285 329 L256 365 L232 338 L219 302 L195 278 L179 239 L151 209 L141 172 L151 131 L129 103 Z"/>
+                    </clipPath>
+                </defs>
+                <circle cx="260" cy="208" r="188" fill="#edf9ff"/>
+                <circle cx="260" cy="208" r="188" fill="url(#marketDots)" clip-path="url(#indiaShape)" opacity="0.72"/>
+                <path d="M171 54 L218 39 L253 52 L284 43 L319 72 L335 112 L373 132 L395 163 L382 188 L342 194 L328 219 L348 244 L331 270 L303 286 L285 329 L256 365 L232 338 L219 302 L195 278 L179 239 L151 209 L141 172 L151 131 L129 103 Z" fill="none" stroke="#b9dce8" stroke-width="2"/>
+                <text x="92" y="155" class="market-story__place">Pakistan</text>
+                <text x="318" y="150" class="market-story__place">Nepal</text>
+                <text x="383" y="237" class="market-story__place">Bangladesh</text>
+                <text x="220" y="392" class="market-story__place">Sri Lanka</text>
+                <circle cx="158" cy="176" r="5" fill="#ff8a37"/>
+                <circle cx="335" cy="145" r="5" fill="#ff8a37"/>
+                <circle cx="375" cy="222" r="5" fill="#ff8a37"/>
+                <circle cx="271" cy="340" r="5" fill="#ff8a37"/>
+            </svg>
+        </div>
+
+        <div class="market-story__content">
+            <p class="market-story__eyebrow">Our markets</p>
+            <h2 id="market-story-title">Serving customers across the region</h2>
+            <div class="market-story__metrics">
+                <div>
+                    <span class="market-story__metric-icon"><i class="fa-solid fa-earth-asia" aria-hidden="true"></i></span>
+                    <strong>450 m</strong>
+                    <small>Potential customers</small>
+                </div>
+                <div>
+                    <span class="market-story__metric-icon market-story__metric-icon--orange"><i class="fa-solid fa-box-open" aria-hidden="true"></i></span>
+                    <strong>$738 b</strong>
+                    <small>Growing regional market</small>
+                </div>
+            </div>
+            <div class="market-story__controls" aria-label="Market information">
+                <button type="button" class="market-story__arrow market-story__previous" aria-label="Previous market"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+                <div class="market-story__dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span></div>
+                <button type="button" class="market-story__arrow market-story__next" aria-label="Next market"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+        </div>
+    </section>
+
+ <!-- features -->
+<section class="features">
+
+    <div class="feature-item">
+        <div class="feature-icon">
+            <i class="fa-solid fa-truck-fast"></i>
+        </div>
+
+        <div class="feature-text">
+            <h3>Free Shipping</h3>
+            <p>On orders above 200$</p>
+        </div>
+    </div>
+    <div class="feature-item">
+        <div class="feature-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+
+        <div class="feature-text">
+            <h3>Secure Payment</h3>
+            <p>100% secure payment</p>
+        </div>
+    </div>
+
+
+    <div class="feature-item">
+        <div class="feature-icon">
+            <i class="fa-solid fa-tag"></i>
+        </div>
+
+        <div class="feature-text">
+            <h3>Best Deals</h3>
+            <p>Save more every day</p>
+        </div>
+    </div>
+    <div class="feature-item">
+        <div class="feature-icon">
+            <i class="fa-solid fa-headset"></i>
+        </div>
+
+        <div class="feature-text">
+            <h3>24/7 Support</h3>
+            <p>We are here to help</p>
+        </div>
+    </div>
+</section>
+<!-- popular categories -->
+<section class="popular-categories" id="popular-categories">
+
+    <div class="categories-header">
+        <h2>Popular Categories</h2>
+
+        <a href="#">
+            View All <span>→</span>
+        </a>
+    </div>
+
+    <div class="category-container">
+
+         <a href="electronic.html" class="category-box">
+            <div class="category-icon">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+           
+            <h3>Electronics</h3>
+            <p>Latest gadgets</p>
+        </a>
+
+        <a href="fashion.html" class="category-box">
+            <div class="category-icon">
+                <i class="fa-solid fa-shirt"></i>
+            </div>
+
+            <h3>Fashion</h3>
+            <p>Style for everyone</p>
+        </a>
+        <a href="footwear.html">
+        <div class="category-box">
+            <div class="category-icon">
+                <i class="fa-solid fa-shoe-prints"></i>
+            </div>
+
+            <h3>Footwear</h3>
+            <p>Walk in style</p>
+        </div>
+        </a>
+        <a href="health.html">
+        <div class="category-box">
+            <div class="category-icon">
+                <i class="fa-solid fa-hospital"></i>
+            </div>
+
+            <h3>Health</h3>
+            <p>Buying your Medcine</p>
+        </div>
+        </a>
+        <a href="makeup.html">
+        <div class="category-box">
+            <div class="category-icon">
+                <i class="fa-solid fa-eye"></i>
+            </div>
+
+            <h3>Beauty</h3>
+            <p>Buy Makeup things</p>
+        </div>
+        </a>
+        <a href="books.html" class="category-box">
+            <div class="category-icon">
+                <i class="fa-solid fa-book"></i>
+            </div>
+
+            <h3>Books</h3>
+            <p>Explore popular books</p>
+        </a>
+        <a href="toys.html" class="category-box">
+            <div class="category-icon">
+                <i class="fa-solid fa-truck"></i>
+            </div>
+
+            <h3>Toys</h3>
+            <p>Fun toys for everyone</p>
+        </a>
+    </div>
+</section>
+<section class="shop-deals">
+
+    <!-- CARD 1 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Customers’ Most-Loved Fashion for you</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img/fasion.webp" alt="Fashion">
+            </div>
+
+            <div class="product-item">
+                <img src="img/shoe.webp" alt="Shoes">
+            </div>
+
+            <div class="product-item">
+                <img src="img/shoe1.webp" alt="Shoes">
+            </div>
+
+            <div class="product-item">
+                <img src="img/fasion1.webp" alt="Fashion">
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CARD 2 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Minimum 50% off | book for all</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img/book1.webp" alt="Book">
+            </div>
+
+            <div class="product-item">
+                <img src="img/book2.webp" alt="book2">
+            </div>
+
+            <div class="product-item">
+                <img src="img/book3.webp" alt="book">
+            </div>
+
+            <div class="product-item">
+                <img src="img/book4.webp" alt="Book1">
+            </div>
+
+        </div>
+
+    </div>
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Daily needs | Starting ₹199</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/clean.webp" alt="Cleaning">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/gero.webp" alt="Grocery">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/tea.webp" alt="Tea">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/babcare.webp" alt="Baby Care">
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CARD 5 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Home theatre upgrade Alexa</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/earbuds.webp" alt="Earbuds">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/head.webp" alt="Headphones">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/neck.webp" alt="Neckband">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/earphone.webp" alt="Earphones">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Deals on Bluetooth loud speakers</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/loud3.webp" alt="Earbuds">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/loud.webp" alt="Headphones">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/loud1.webp" alt="Neckband">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/loud2.webp" alt="Earphones">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Starting ₹149 | Bestselling shirt,pant and tshirt</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/pant.webp" alt="Earbuds">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/tsirt.webp" alt="Headphones">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/shirt.webp" alt="Neckband">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/jens.webp" alt="Earphones">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Fun for everyone</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/toy1.webp" alt="Earbuds">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/toy2.webp" alt="Headphones">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/toy3.webp" alt="Neckband">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/toy4.webp" alt="Earphones">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Starting ₹99 | Small Child Doll </h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/toys1.webp" alt="Earbuds">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/toys2.webp" alt="Headphones">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/toys3.webp" alt="Neckband">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/toys4.webp" alt="Earphones">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Popular | smartphone Brands </h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/phone.webp" alt="Earbuds">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/phone3.webp" alt="Headphones">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/phone5.webp" alt="Neckband">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/phone2.webp" alt="Earphones">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Deals on keyboard,mouse & more</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/keyboard.webp" alt="Earbuds">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/monitor.webp" alt="Headphones">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/mouse.webp" alt="Neckband">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/keyboard2.webp" alt="Earphones">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Up to 60% off | Household needs for your family</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/household.webp" alt="Earbuds">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/household1.webp" alt="Headphones">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/household2.webp" alt="Neckband">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/household3.webp" alt="Earphones">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="deal-card">
+
+        <div class="deal-title">
+            <h2>Pet food | Starting Rs.99</h2>
+            <span>›</span>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-item">
+                <img src="img2/pet.webp" alt="Earbuds">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/pet1.webp" alt="Headphones">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/pet2.webp" alt="Neckband">
+            </div>
+
+            <div class="product-item">
+                <img src="img2/pet3.webp" alt="Earphones">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="site-footer__benefits" aria-label="Drazoe shopping benefits">
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></span>
+            <span><strong>Fast, reliable delivery</strong><small>Carefully delivered to your door</small></span>
+        </div>
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+            <span><strong>Secure shopping</strong><small>Your trust matters to us</small></span>
+        </div>
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-tags" aria-hidden="true"></i></span>
+            <span><strong>Everyday value</strong><small>Great finds at great prices</small></span>
+        </div>
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span>
+            <span><strong>Here to help</strong><small>Get in touch with our team</small></span>
+        </div>
+    </div>
+
+    <div class="site-footer__main">
+        <div class="site-footer__brand">
+            <a href="index.html" class="site-footer__logo"><span>D</span>RAZOE</a>
+            <p>Shop Beyond Limits</p>
+            <p class="site-footer__description">Discover thoughtful picks, everyday essentials and the latest deals—all in one place.</p>
+            <a class="site-footer__contact" href="contact.html"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i> We're happy to help <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="site-footer__column">
+            <h2>Shop</h2>
+            <a href="shope.html">All products</a>
+            <a href="electronic.html">Electronics</a>
+            <a href="fashion.html">Fashion</a>
+            <a href="footwear.html">Footwear</a>
+            <a href="makeup.html">Beauty &amp; makeup</a>
+            <a href="books.html">Books</a>
+            <a href="toys.html">Toys</a>
+        </div>
+
+        <div class="site-footer__column">
+            <h2>Discover</h2>
+            <a href="deals.html">Deals &amp; offers</a>
+            <a href="about.html">About Drazoe</a>
+            <a href="contact.html">Contact us</a>
+            <a href="cart.html">Your cart</a>
+        </div>
+
+        <div class="site-footer__column site-footer__support">
+            <h2>Need a hand?</h2>
+            <p>Questions about shopping or an order? Our team is ready to help.</p>
+            <a class="site-footer__support-link" href="contact.html"><i class="fa-solid fa-comments" aria-hidden="true"></i> Visit customer support</a>
+            <a class="site-footer__support-link" href="admin.html"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Admin dashboard</a>
+            <a href="login.html">Sign in to your account</a>
+        </div>
+    </div>
+
+    <div class="site-footer__bottom">
+        <a href="index.html" class="site-footer__bottom-logo">DRAZOE</a>
+        <p>© 2026 DRAZOE. All rights reserved.</p>
+        <a class="site-footer__back-top" href="#top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
+</footer>
+<script src="cart.js" defer></script>
+<script src="site-interactions.js" defer></script>
+<script src="mobile-nav.js" defer></script>
+</body>
+</html>

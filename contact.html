@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body id="top">
+    
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span>𝓓</span>𝓡𝓐𝓩𝓞𝓔
+        <small>Shop Beyond Limits</small>
+    </a>
+
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="shope.html">Shop</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+
+    <div class="right-section">
+
+        
+        <div class="search-box">
+
+            <input type="text" placeholder="Search products...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+
+   <!-- login singup -->
+        
+       <a href="login.html" class="icon">
+        <i class="fa-solid fa-user"></i>
+        login/SingUp
+       </a>
+       <a href="cart.html" class="icon">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+        <p id="cart-span">0</p>
+       </a>
+    </div>
+</header>
+
+<section class="contact-page">
+
+    <!-- Hero -->
+    <div class="contact-hero">
+        <div class="hero-text">
+            <small>•GET IN TOUCH</small>
+            <h1>CONTACT US</h1>
+            <h2>WE ARE HERE TO HELP</h2>
+
+            <p>
+                Have a question, suggestion or need support? Feel free to reach out.<br>
+                Our team is always ready to assist you.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- Main Contact Area -->
+    <div class="contact-main">
+        <div class="contact-info">
+
+            <h3>Contact Information</h3>
+
+            <div class="info-item info-item--location">
+                <b><i class="fa-solid fa-location-dot"></i></b>
+                <div>
+                    <strong>Visit our campus</strong>
+                    <p>RK University,Tramba Road,<br>
+                    Rajkot - 360001, Gujarat, India</p>
+                    <a class="location-directions" href="https://www.google.com/maps/search/?api=1&amp;query=RK+University%2C+Tramba+Road%2C+Rajkot+-+360001%2C+Gujarat%2C+India" target="_blank" rel="noopener noreferrer">
+                        Get directions <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <b><i class="fa-solid fa-phone"></i></b>
+                <div>
+                    <strong>Phone</strong>
+                    <p>+91 91454 55528<br>
+                    (Mon - Sat, 9:00 AM - 7:00 PM)</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <b><i class="fa-solid fa-envelope"></i></b>
+                <div>
+                    <strong>Email</strong>
+                    <p>eccmerce@drazoe.com<br>
+                    We reply within 24 hours</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <b><i class="fa-solid fa-comments"></i></b>
+                <div>
+                    <strong>Live Chat</strong>
+                    <p>Chat with us on our website<br>
+                    (Available 24/7)</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <form class="contact-form" novalidate>
+
+    <div class="message-form">
+
+        <h3>Send Us a Message</h3>
+
+        <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+
+        <div class="form-row">
+            <div class="validation-field">
+                <input type="text" name="name" placeholder="Write Your Name *" required>
+                <small class="field-error" data-error-for="name">Please Enter Your Name</small>
+            </div>
+
+            <div class="validation-field">
+                <input type="email" name="email" placeholder="Write Your Email *" required>
+                <small class="field-error" data-error-for="email">Please Enter Your Email</small>
+            </div>
+        </div>
+
+        <div class="validation-field">
+            <input type="tel" name="phone" placeholder="Write Your Phone *" pattern="[0-9]{10,15}" required>
+            <small class="field-error" data-error-for="phone">Please Enter Your Phone</small>
+        </div>
+
+        <div class="validation-field">
+            <select name="subject" required>
+                <option value="">Select Subject</option>
+                <option>Order Support</option>
+                <option>Product Question</option>
+                <option>Payment Issue</option>
+                <option>Overload Issue</option>
+                <option>Other</option>
+            </select>
+            <small class="field-error" data-error-for="subject">Please Enter Your Subject</small>
+        </div>
+
+        <div class="validation-field">
+            <textarea name="message" placeholder="Write Your Message *" required></textarea>
+            <small class="field-error" data-error-for="message">Please Enter Your Message</small>
+        </div>
+
+        <button type="submit">
+            <i class="fa-solid fa-plane"></i>
+            Send Message
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+</form>
+        <!-- Stay Connected -->
+        <div class="connected">
+
+            <h3>STAY CONNECTED</h3>
+            <h4>WITH DRAZOE</h4>
+
+            <div class="connect-item">
+                <b><i class="fa-solid fa-heart"></i></b>
+                <span>
+                    <strong>100% Secure Shopping</strong>
+                    Your data is always safe
+                </span>
+            </div>
+
+            <div class="connect-item">
+                <b><i class="fa-solid fa-truck-fast"></i></b>
+                <span>
+                    <strong>Fast & Reliable Delivery</strong>
+                    On time, every time
+                </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="site-footer__benefits" aria-label="Drazoe shopping benefits">
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></span>
+            <span><strong>Fast, reliable delivery</strong><small>Carefully delivered to your door</small></span>
+        </div>
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+            <span><strong>Secure shopping</strong><small>Your trust matters to us</small></span>
+        </div>
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-tags" aria-hidden="true"></i></span>
+            <span><strong>Everyday value</strong><small>Great finds at great prices</small></span>
+        </div>
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span>
+            <span><strong>Here to help</strong><small>Get in touch with our team</small></span>
+        </div>
+    </div>
+
+    <div class="site-footer__main">
+        <div class="site-footer__brand">
+            <a href="index.html" class="site-footer__logo"><span>D</span>RAZOE</a>
+            <p>Shop Beyond Limits</p>
+            <p class="site-footer__description">Discover thoughtful picks, everyday essentials and the latest deals—all in one place.</p>
+            <a class="site-footer__contact" href="contact.html"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i> We're happy to help <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="site-footer__column">
+            <h2>Shop</h2>
+            <a href="shope.html">All products</a>
+            <a href="electronic.html">Electronics</a>
+            <a href="fashion.html">Fashion</a>
+            <a href="footwear.html">Footwear</a>
+            <a href="makeup.html">Beauty &amp; makeup</a>
+        </div>
+
+        <div class="site-footer__column">
+            <h2>Discover</h2>
+            <a href="deals.html">Deals &amp; offers</a>
+            <a href="about.html">About Drazoe</a>
+            <a href="contact.html">Contact us</a>
+            <a href="cart.html">Your cart</a>
+        </div>
+
+        <div class="site-footer__column site-footer__support">
+            <h2>Need a hand?</h2>
+            <p>Questions about shopping or an order? Our team is ready to help.</p>
+            <a class="site-footer__support-link" href="contact.html"><i class="fa-solid fa-comments" aria-hidden="true"></i> Visit customer support</a>
+            <a href="login.html">Sign in to your account</a>
+        </div>
+    </div>
+
+    <div class="site-footer__bottom">
+        <a href="index.html" class="site-footer__bottom-logo">DRAZOE</a>
+        <p>© 2026 DRAZOE. All rights reserved.</p>
+        <a class="site-footer__back-top" href="#top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
+</footer>
+<script src="cart.js" defer></script>
+<script src="site-interactions.js" defer></script>
+<script src="mobile-nav.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f6fb">
+    <title>Admin Login | Drazoe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="admin-login-page">
+    <main class="admin-login-card">
+        <a href="index.html" class="logo admin-login-logo"><span>𝓓</span>𝓡𝓐𝓩𝓞𝓔<small>Shop Beyond Limits</small></a>
+        <span class="admin-login-icon" aria-hidden="true"><i class="fa-solid fa-lock"></i></span>
+        <p class="admin-eyebrow">DRAZOE STORE MANAGEMENT</p>
+        <h1>Admin sign in</h1>
+        <p class="admin-login-description">Sign in to open your store dashboard.</p>
+
+        <form id="admin-login-form" class="admin-login-form">
+            <label for="admin-username">Username</label>
+            <div class="admin-login-input">
+                <i class="fa-solid fa-user" aria-hidden="true"></i>
+                <input id="admin-username" name="username" type="text" autocomplete="username" required autofocus>
+            </div>
+
+            <label for="admin-password">Password</label>
+            <div class="admin-login-input">
+                <i class="fa-solid fa-key" aria-hidden="true"></i>
+                <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+                <button class="admin-password-toggle" type="button" aria-label="Show password" aria-pressed="false">
+                    <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <p id="admin-login-message" class="admin-login-message" role="alert" aria-live="polite"></p>
+            <button class="admin-login-submit" type="submit">Sign in <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        </form>
+
+        <p class="admin-login-warning"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Demo login only: credentials are stored in the website code. Do not use real or production passwords here.</p>
+        <a href="index.html" class="admin-login-back"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to store</a>
+    </main>
+    <script src="admin-auth.js" defer></script>
+    <script src="site-interactions.js" defer></script>
+    <script src="admin-login.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-admin-protected="true">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Drazoe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="admin-auth.js"></script>
+</head>
+<body id="top">
+    <header class="navbar">
+        <a href="index.html" class="logo"><span>𝓓</span>𝓡𝓐𝓩𝓞𝓔<small>Shop Beyond Limits</small></a>
+        <nav class="menu" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="shope.html">Shop</a>
+            <a href="admin.html" class="active" aria-current="page">Admin</a>
+        </nav>
+        <div class="admin-header-actions">
+            <button class="admin-back-link" id="admin-logout" type="button"><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i> Sign out</button>
+            <a class="admin-secondary-link" href="index.html">Back to store</a>
+        </div>
+    </header>
+
+    <main class="admin-page">
+        <section class="admin-heading">
+            <div>
+                <p class="admin-eyebrow">DRAZOE STORE MANAGEMENT</p>
+                <h1>Admin dashboard</h1>
+                <p>Open every storefront page and manage your product catalog from one place.</p>
+            </div>
+            <div class="admin-heading-actions">
+                <a class="admin-secondary-link" href="#site-pages"><i class="fa-solid fa-grip" aria-hidden="true"></i> Website pages</a>
+                <a class="admin-primary-link" href="#products"><i class="fa-solid fa-box-open" aria-hidden="true"></i> Manage products</a>
+            </div>
+        </section>
+
+        <section class="admin-stats" aria-label="Website summary">
+            <article class="admin-stat-card">
+                <span class="admin-stat-icon"><i class="fa-solid fa-box-open" aria-hidden="true"></i></span>
+                <div><p>Managed products</p><strong id="admin-product-count">0</strong></div>
+            </article>
+            <article class="admin-stat-card">
+                <span class="admin-stat-icon admin-stat-icon--green"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
+                <div><p>Categories used</p><strong id="admin-category-count">0</strong></div>
+            </article>
+            <article class="admin-stat-card">
+                <span class="admin-stat-icon admin-stat-icon--purple"><i class="fa-solid fa-window-maximize" aria-hidden="true"></i></span>
+                <div><p>Website pages</p><strong id="admin-page-count">0</strong></div>
+            </article>
+        </section>
+
+        <p class="admin-notice" role="status" aria-live="polite"></p>
+
+        <section class="admin-panel admin-site-panel" id="site-pages">
+            <div class="admin-panel-heading">
+                <div>
+                    <p class="admin-eyebrow">FULL WEBSITE ACCESS</p>
+                    <h2>Website pages</h2>
+                </div>
+                <span class="admin-heading-icon admin-heading-icon--purple"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+            </div>
+            <p class="admin-panel-description">Jump straight to any page on your store. Use your browser's back button to return here.</p>
+            <div class="admin-page-grid">
+                <a class="admin-page-link" href="index.html"><span><i class="fa-solid fa-house" aria-hidden="true"></i></span><strong>Home</strong><small>Homepage &amp; featured items</small></a>
+                <a class="admin-page-link" href="shope.html"><span><i class="fa-solid fa-store" aria-hidden="true"></i></span><strong>Shop</strong><small>Browse the full catalog</small></a>
+                <a class="admin-page-link" href="deals.html"><span><i class="fa-solid fa-tags" aria-hidden="true"></i></span><strong>Deals</strong><small>Offers and promotions</small></a>
+                <a class="admin-page-link" href="about.html"><span><i class="fa-solid fa-circle-info" aria-hidden="true"></i></span><strong>About</strong><small>Store information</small></a>
+                <a class="admin-page-link" href="contact.html"><span><i class="fa-solid fa-envelope" aria-hidden="true"></i></span><strong>Contact</strong><small>Customer support page</small></a>
+                <a class="admin-page-link" href="electronic.html"><span><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></span><strong>Electronics</strong><small>Electronics category</small></a>
+                <a class="admin-page-link" href="fashion.html"><span><i class="fa-solid fa-shirt" aria-hidden="true"></i></span><strong>Fashion</strong><small>Fashion category</small></a>
+                <a class="admin-page-link" href="footwear.html"><span><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i></span><strong>Footwear</strong><small>Footwear category</small></a>
+                <a class="admin-page-link" href="health.html"><span><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></span><strong>Health</strong><small>Health category</small></a>
+                <a class="admin-page-link" href="makeup.html"><span><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span><strong>Beauty</strong><small>Beauty &amp; makeup</small></a>
+                <a class="admin-page-link" href="cart.html"><span><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i></span><strong>Cart</strong><small>View the shopping cart</small></a>
+                <a class="admin-page-link" href="login.html"><span><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i></span><strong>Login</strong><small>Customer sign-in page</small></a>
+                <a class="admin-page-link" href="signup.html"><span><i class="fa-solid fa-user-plus" aria-hidden="true"></i></span><strong>Sign up</strong><small>New customer registration</small></a>
+            </div>
+        </section>
+
+        <div class="admin-content" id="products">
+            <section class="admin-panel admin-form-panel" id="catalog-form">
+                <div class="admin-panel-heading">
+                    <div>
+                        <p class="admin-eyebrow">PRODUCT CATALOG</p>
+                        <h2 id="product-form-title">Add a product</h2>
+                    </div>
+                    <span class="admin-heading-icon"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+                </div>
+                <form id="admin-product-form">
+                    <input type="hidden" name="product-id">
+                    <label for="admin-product-name">Product name</label>
+                    <input id="admin-product-name" name="name" type="text" maxlength="80" placeholder="e.g. Classic cotton shirt" required>
+
+                    <label for="admin-product-price">Price (₹)</label>
+                    <input id="admin-product-price" name="price" type="number" min="1" step="1" placeholder="499" required>
+
+                    <label for="admin-product-category">Category</label>
+                    <select id="admin-product-category" name="category" required>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Fashion">Fashion</option>
+                        <option value="Footwear">Footwear</option>
+                        <option value="Beauty">Beauty &amp; Makeup</option>
+                        <option value="Home">Home</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="admin-product-image">Image path or URL</label>
+                    <input id="admin-product-image" name="image" type="text" maxlength="500" placeholder="img/product.webp or https://..." required>
+                    <p class="admin-field-hint">Use a project image path or a full http(s) image URL.</p>
+
+                    <div class="admin-form-actions">
+                        <button class="admin-submit" type="submit"><i class="fa-solid fa-plus" aria-hidden="true"></i> <span>Add product</span></button>
+                        <button class="admin-cancel" id="admin-cancel-edit" type="button" hidden>Cancel edit</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="admin-panel admin-products-panel">
+                <div class="admin-panel-heading">
+                    <div>
+                        <p class="admin-eyebrow">YOUR INVENTORY</p>
+                        <h2>Managed products</h2>
+                    </div>
+                    <span class="admin-heading-icon admin-heading-icon--green"><i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i></span>
+                </div>
+                <p class="admin-panel-description">Products added here appear on the Shop page.</p>
+                <div class="admin-table-wrap">
+                    <table class="admin-product-table">
+                        <thead>
+                            <tr><th scope="col">Product</th><th scope="col">Category</th><th scope="col">Price</th><th scope="col">Actions</th></tr>
+                        </thead>
+                        <tbody id="admin-product-list"></tbody>
+                    </table>
+                    <p class="admin-empty" id="admin-empty-state">No managed products yet. Add your first product using the form.</p>
+                </div>
+            </section>
+        </div>
+
+        <p class="admin-storage-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Website links provide page access; only managed products can be edited here. Product changes are saved in this browser only. The admin login is a client-side demo and is not secure; server-side access control and backend management for orders and customers are not available.</p>
+    </main>
+
+    <script src="admin.js" defer></script>
+    <script src="mobile-nav.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body id="top">
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span>𝓓</span>𝓡𝓐𝓩𝓞𝓔
+        <small>Shop Beyond Limits</small>
+    </a>
+
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="shope.html" class="active">Shop</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+
+    <div class="right-section">
+
+        
+        <div class="search-box">
+
+            <input type="text" placeholder="Search products...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+
+
+   <!-- login singup -->
+        
+       <a href="login.html" class="icon">
+        <i class="fa-solid fa-user"></i>
+        login/SingUp
+       </a>
+       <a href="cart.html" class="icon">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+        <p id="cart-span">0</p>
+       </a>
+    </div>
+</header>
+
+   <!-- shope page -->
+ <section class="shop-page">
+
+    <!-- SHOP BANNER -->
+    <div class="shop-banner">
+        <div class="banner-content">
+            <small>SHOP NOW</small>
+            <h1>Best Products, <span>Better Life</span></h1>
+            <p>Top quality products at unbeatable prices.</p>
+        </div>
+    </div>
+
+    <div class="shop-container">
+
+        <aside class="category-sidebar">
+
+            <h3>Categories</h3>
+
+            <div class="category-links">
+            <a href="shope.html" class="category ">
+                <span>☰</span>
+                All Products
+                <b>›</b>
+            </a>
+
+            <a href="electronic.html" class="category active ">
+                <span>📱</span>
+                Electronics
+                <b>›</b>
+            </a>
+
+            <a href="fashion.html" class="category">
+                <span>👕</span>
+                Fashion
+                <b>›</b>
+            </a>
+
+            <a href="footwear.html" class="category ">
+                <span>👟</span>
+                Footwear
+                <b>›</b>
+            </a>
+
+            <a href="health.html" class="category">
+                <span>🏥</span>
+                Health & Medcine
+                <b>›</b>
+            </a>
+
+            <a href="makeup.html" class="category">
+                <span>💄</span>
+                Beauty & Makeup
+                <b>›</b>
+            </a>
+            </div>
+
+            <form class="shop-filters" data-size-filter="none">
+                <div class="shop-filters__heading">
+                    <div><span>Refine your search</span><h4>Filters</h4></div>
+                    <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+                </div>
+                <fieldset class="shop-filter-group">
+                    <legend>Price range</legend>
+                    <div class="price-range-inputs">
+                        <label class="price-input"><span>₹</span><input name="min-price" type="number" min="0" step="50" placeholder="Min" inputmode="numeric" aria-label="Minimum price"></label>
+                        <span class="price-range-separator">to</span>
+                        <label class="price-input"><span>₹</span><input name="max-price" type="number" min="0" step="50" placeholder="Max" inputmode="numeric" aria-label="Maximum price"></label>
+                    </div>
+                    <button class="filter-apply" type="submit">Apply price</button>
+                </fieldset>
+                <button class="filter-reset" type="reset">Clear all filters</button>
+            </form>
+
+        </aside>
+
+
+        <!-- PRODUCTS AREA -->
+        <main class="products-area">
+
+            <div class="products-header">
+
+                <div>
+                    <h2>Electronics</h2>
+                    <p>Latest gadgets. Best prices.</p>
+                </div>
+
+                <div class="sort-area">
+                    <select>
+                        <option>Sort by: Latest</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                    </select>
+
+                    <button class="view-btn active">▦</button>
+                    <button class="view-btn">☷</button>
+                </div>
+
+            </div>
+
+            <p class="filter-results" role="status" aria-live="polite"></p>
+
+            <!-- PRODUCT GRID -->
+            <div class="shop-product-grid">
+
+                <!-- PRODUCT 1 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img2/phone.webp" alt="iPhone 15 Pro Max">
+                    </div>
+
+                    <h3>iPhone 15 Pro Max</h3>
+
+                    <strong>₹1,49,900</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img2/earbuds.webp" alt="boAt Airdopes 141">
+                    </div>
+
+                    <h3>HAMMER Airdopes 141</h3>
+
+                    <strong>₹1,299</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img2/head.webp" alt="Sony Headphone">
+                    </div>
+
+                    <h3>Sony WH-CH720N</h3>
+
+                    <strong>₹8,990</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img/air.webp" alt="Smart Watch">
+                    </div>
+
+                    <h3>Noise ColorFit Pro 5</h3>
+
+                    <strong>₹2,499</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 5 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img/mac.webp" alt="MacBook Air">
+                    </div>
+
+                    <h3>MacBook Air M2</h3>
+
+                    <strong>₹1,89,900</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 6 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img/air.webp" alt="Samsung Galaxy Buds">
+                    </div>
+
+                    <h3>Samsung Galaxy Buds2</h3>
+
+                    <strong>₹1,999</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 7 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img/power.webp" alt="Mi Power Bank">
+                    </div>
+
+                    <h3>Mi Power Bank 20000mAh</h3>
+
+                    <strong>₹1,799</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+                <!-- PRODUCT 8-->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img/hp.webp" alt="Mi Power Bank">
+                    </div>
+
+                    <h3>Hp Laptop</h3>
+
+                    <strong>₹97,799</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+                <!-- PRODUCT 9 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img/grinder.webp" alt="Mi Power Bank">
+                    </div>
+
+                    <h3>Grinder</h3>
+
+                    <strong>₹10,799</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+                <!-- PRODUCT 10 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img2/monitor.webp" alt="Mi LED Smart TV">
+                    </div>
+
+                    <h3>Mi LED Smart TV 43 inch</h3>
+
+                    <strong>₹24,999</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+                <!-- PRODUCT 11 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img/fridge.webp" alt="Mi LED Smart TV">
+                    </div>
+
+                    <h3>Fridge</h3>
+
+                    <strong>₹24,999</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+                <!-- PRODUCT 12 -->
+                <div class="product-card">
+
+
+                    <div class="product-image">
+                        <img src="img/img6.jpeg" alt="Mi LED Smart TV">
+                    </div>
+
+                    <h3>Washing Machine</h3>
+
+                    <strong>₹20,999</strong>
+
+                    <button class="cart-btn">
+                        🛒 &nbsp; Add to Cart
+                    </button>
+                    
+                    <button class="cart-btnn">
+                         &nbsp; Buy
+                    </button>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="site-footer__benefits" aria-label="Drazoe shopping benefits">
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></span>
+            <span><strong>Fast, reliable delivery</strong><small>Carefully delivered to your door</small></span>
+        </div>
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+            <span><strong>Secure shopping</strong><small>Your trust matters to us</small></span>
+        </div>
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-tags" aria-hidden="true"></i></span>
+            <span><strong>Everyday value</strong><small>Great finds at great prices</small></span>
+        </div>
+        <div class="site-footer__benefit">
+            <span class="site-footer__benefit-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span>
+            <span><strong>Here to help</strong><small>Get in touch with our team</small></span>
+        </div>
+    </div>
+
+    <div class="site-footer__main">
+        <div class="site-footer__brand">
+            <a href="index.html" class="site-footer__logo"><span>D</span>RAZOE</a>
+            <p>Shop Beyond Limits</p>
+            <p class="site-footer__description">Discover thoughtful picks, everyday essentials and the latest deals—all in one place.</p>
+            <a class="site-footer__contact" href="contact.html"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i> We're happy to help <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="site-footer__column">
+            <h2>Shop</h2>
+            <a href="shope.html">All products</a>
+            <a href="electronic.html">Electronics</a>
+            <a href="fashion.html">Fashion</a>
+            <a href="footwear.html">Footwear</a>
+            <a href="makeup.html">Beauty &amp; makeup</a>
+        </div>
+
+        <div class="site-footer__column">
+            <h2>Discover</h2>
+            <a href="deals.html">Deals &amp; offers</a>
+            <a href="about.html">About Drazoe</a>
+            <a href="contact.html">Contact us</a>
+            <a href="cart.html">Your cart</a>
+        </div>
+
+        <div class="site-footer__column site-footer__support">
+            <h2>Need a hand?</h2>
+            <p>Questions about shopping or an order? Our team is ready to help.</p>
+            <a class="site-footer__support-link" href="contact.html"><i class="fa-solid fa-comments" aria-hidden="true"></i> Visit customer support</a>
+            <a href="login.html">Sign in to your account</a>
+        </div>
+    </div>
+
+    <div class="site-footer__bottom">
+        <a href="index.html" class="site-footer__bottom-logo">DRAZOE</a>
+        <p>© 2026 DRAZOE. All rights reserved.</p>
+        <a class="site-footer__back-top" href="#top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
+</footer>
+<script src="shop-filters.js" defer></script>
+<script src="cart.js" defer></script>
+<script src="site-interactions.js" defer></script>
+<script src="mobile-nav.js" defer></script>
+</body>
+</html>

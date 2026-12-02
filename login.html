@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body id="top">
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span>𝓓</span>𝓡𝓐𝓩𝓞𝓔
+        <small>Shop Beyond Limits</small>
+    </a>
+
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="shope.html">Shop</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+
+    <div class="right-section">
+
+        
+        <div class="search-box">
+
+            <input type="text" placeholder="Search products...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+      
+   <!-- login singup -->
+        
+       <a href="login.html" class="icon">
+        <i class="fa-solid fa-user"></i>
+        login/SingUp
+       </a>
+       <a href="cart.html" class="icon">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+        <p id="cart-span">0</p>
+       </a>
+    </div>
+</header>
+<form action="#" class="login-form" novalidate>
+<div class="login-hero-cont">
+    <div class="login-box">
+
+        <h2>Welcome Back To <span>DRAZOE</span></h2>
+        <p class="login-subtitle">Login to your account and continue shopping</p>
+    
+        <div class="auth-validation-field">
+            <div class="input-box">
+                <span><i class="fa-solid fa-envelope"></i></span>
+                <input type="text" name="identity" placeholder="Email or Phone Number" required>
+            </div>
+            <small class="auth-field-error" data-login-error="identity">Please Enter Your Email or Phone</small>
+        </div>
+    
+        <div class="auth-validation-field">
+            <div class="input-box">
+                <span><i class="fa-solid fa-lock"></i></span>
+                <input type="password" name="password" placeholder="Password" required>
+                <span class="eye"><i class="fa-solid fa-eye"></i></span>
+            </div>
+            <small class="auth-field-error" data-login-error="password">Please Enter Your Password</small>
+        </div>
+    
+        <div class="login-options">
+            <label>
+                <input type="checkbox" checked>
+                Remember me
+            </label>
+    
+            <a href="#">Forgot password?</a>
+        </div>
+    
+        <button class="login-btn" type="submit">Login →</button>
+    
+        <div class="or">
+            <span></span>
+            OR
+            <span></span>
+        </div>
+    
+        <div class="login-social">
+    
+            <button class="google-btn">
+                <b><i class="fa-brands fa-google"></i></b> Continue with Google
+            </button>
+    
+            <button class="facebook-btn">
+                <b><i class="fa-brands fa-facebook"></i></b> Continue with Facebook
+            </button>
+    
+        </div>
+    
+        <p class="signup-text">
+            Don't have an account?
+            <a href="signup.html">Sign Up</a>
+        </p>
+    
+    </div>
+</div>
+</form>
+<script src="cart.js" defer></script>
+<script src="site-interactions.js" defer></script>
+<script src="mobile-nav.js" defer></script>
+</body>
+</html>
